@@ -16,5 +16,6 @@ The JSON file is a simple structure: A list of elements, each of which holds sev
 
 ## YMDB
 
-Note: YMDB current json file is not correct, as is missing some colons to separate the elements inside it. It can be fixed with a sed command:
-"sed 's/}{/},{/g'". YMDB is a one line json file, so brackets without separating colons can be detected and corrected easily 
+Note: YMDB current json file is not correct, as is missing some colons to separate the elements inside it. It can be fixed with a sed command. YMDB is a one line json file, so brackets without separating colons can be detected and corrected easily 
+
+"sed 's/}{/},{/g' ymdb.json > corrected-ymdb.json"

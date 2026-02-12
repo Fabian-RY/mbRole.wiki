@@ -1,4 +1,4 @@
-qECMDB, YMDB and HMDB are three different metabolite databases, each focused on one different organism: Escherichia coli, Yeast and Human, respectively. They have a lot of similarities, as they use a similar ID approach and the way of extracting information from each is relatively similar.
+ECMDB, YMDB and HMDB are three different metabolite databases, each focused on one different organism: Escherichia coli, Yeast and Human, respectively. They have a lot of similarities, as they use a similar ID approach and the way of extracting information from each is relatively similar.
 
 ## ECMDB
 

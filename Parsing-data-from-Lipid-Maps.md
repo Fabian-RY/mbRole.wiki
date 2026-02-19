@@ -12,7 +12,7 @@ An sdf file consists on molecules separated by $$$$, each of witch contains sect
 
 SDF can be parsed using specialized libraries: Openbabel being one of them. However, file structure is simple enough for our goal (getting the different annotations and categories a molecule belongs to, and this can be achieved without any hard dependencies, by parsing the desired sections line by line.
 
-The image present an example of the annotation part of the file, which follows the structure of the molecule: it contains fields for the ID, different metadata and categories
+The image present an example of the annotation part of the file (from line 96 onwards): it contains fields for the ID, different metadata and categories. Before that, it is the structure of the molecule (lines 88 to 96)
 
 <img width="703" height="574" alt="image" src="https://github.com/user-attachments/assets/6eca1817-024f-432a-993c-b71c921758a9" />
 

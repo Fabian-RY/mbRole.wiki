@@ -12,6 +12,25 @@ In order to run mbrole-cli, these packages need to be installed
 
 # Installation
 
-The intended way to install mbrole-cli is via PyPi, however, it is not yet available there. You can clone the git repository and install the dependencies manually via pip or with help of software manages like conda or uv.
+The intended way to install mbrole-cli is via PyPi, however, it is not yet available there. The current installation process is:
+
+1) Download or clone the repository
+
+```
+    git clone https://github.com/Fabian-RY/mbRole/
+    cd mbrole
+```
+
+2) Install the package, either in your system or in a virtual environment
+
+```
+    pip install .
+```
+
+3) Run mbrole-cli command to check installation was complete
+
+```
+   mbrole-cli -h
+```
 
 This section will be updated as soon as the package is available
